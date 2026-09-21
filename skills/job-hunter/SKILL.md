@@ -25,6 +25,7 @@ Use this order of work:
 Before searching or applying, locate or create:
 
 - `data/profile.yaml`: role preferences, locations, compensation, constraints, and user identity boundaries.
+- `config/user.local.yaml`, if present, otherwise `config/user.example.yaml`: personal variables such as digest delivery, Instinct inbox, timezone, and privacy settings.
 - `data/job_tracker.csv`: canonical memory table.
 - `data/company_targets.csv`: cold-outreach company memory table for high-fit companies that may not have a current opening.
 - `data/submission_log.csv`: append-only record of submissions and messages.
@@ -42,6 +43,7 @@ Prefer low-risk tools first:
 - Use official APIs, RSS feeds, company career pages, and ATS pages before scraping.
 - Use CSV/JSON files as durable memory unless the user has connected a database, Airtable, Sheets, or CRM.
 - Use email, calendar, LinkedIn, or job-board accounts only after the user has connected the relevant tool and approved the specific action.
+- Send a daily digest to Instinct only when the user's config enables it and an email-sending connector is available. Do not send resumes or application materials to Instinct unless the config explicitly allows that data.
 
 ## Tracker Discipline
 
