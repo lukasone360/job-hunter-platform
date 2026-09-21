@@ -1,0 +1,36 @@
+# Copy this file to config/user.local.yaml and fill in personal values.
+# Keep user.local.yaml private; it is ignored by git.
+user:
+  name: "Your Name"
+  timezone: "Asia/Jerusalem"
+
+delivery:
+  daily_digest:
+    enabled: true
+    channel: "instinct_email"
+    send_time_local: "08:30"
+    max_opportunities: 5
+  instinct:
+    enabled: true
+    inbox_email: "your-personal-inbox@mail.instinct.com"
+    subject_prefix: "[Job Hunter]"
+    include_sections:
+      - "top_5_opportunities"
+      - "new_open_roles"
+      - "new_cold_outreach_targets"
+      - "approval_queue"
+      - "follow_ups_due"
+      - "tracker_changes"
+
+privacy:
+  allow_digest_to_instinct: true
+  allow_resume_to_instinct: false
+  allow_external_email_sending: false
+  require_approval_before_applications: true
+  require_approval_before_cold_outreach: true
+
+paths:
+  profile: "data/profile.yaml"
+  job_tracker: "data/job_tracker.csv"
+  company_targets: "data/company_targets.csv"
+  submission_log: "data/submission_log.csv"
