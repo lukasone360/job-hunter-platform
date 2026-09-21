@@ -1,3 +1,4 @@
+config/user.local.yaml
 resumes/
 .DS_Store
 *.log
