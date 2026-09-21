@@ -2,6 +2,10 @@
 
 A Codex-powered, Instinct-connected, approval-based job-hunting platform. It is designed to find roles, score fit, track the pipeline, draft application materials, send a daily digest to a personal Instinct inbox, and stop for human approval before submitting anything under your name.
 
+## Fast Setup
+
+Start with [INSTALL.md](INSTALL.md). It walks through configuring your profile, adding an Instinct inbox, connecting Gmail, validating the trackers, previewing the dashboard, and activating the daily automation.
+
 ## What This Contains
 
 - `skills/job-hunter/`: a reusable Codex skill for the job-hunter agent workflow.
@@ -17,10 +21,11 @@ A Codex-powered, Instinct-connected, approval-based job-hunting platform. It is 
 
 ## Start Here
 
-1. Copy `config/user.example.yaml` to `config/user.local.yaml` and set your Instinct inbox.
-2. Edit `data/profile.yaml` with your real preferences.
-3. Add resume versions under `resumes/` or link them in `profile.yaml`.
-4. Run:
+1. Read [INSTALL.md](INSTALL.md).
+2. Copy `config/user.example.yaml` to `config/user.local.yaml` and set your Instinct inbox.
+3. Edit `data/profile.yaml` with your real preferences.
+4. Add resume versions under `resumes/` or link them in `profile.yaml`.
+5. Run:
 
 ```bash
 python3 scripts/job_tracker.py validate-all
@@ -28,7 +33,7 @@ python3 scripts/job_tracker.py export-dashboard
 python3 -m http.server 8787
 ```
 
-5. Open `http://localhost:8787/dashboard/`.
+6. Open `http://localhost:8787/dashboard/`.
 
 ## Philosophy
 
