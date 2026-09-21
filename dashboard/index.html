@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Job Hunter Dashboard</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Job Hunter</p>
+          <h1>Application Pipeline</h1>
+        </div>
+        <div class="actions">
+          <label class="file-button">
+            <input id="csvInput" type="file" accept=".csv" />
+            Load CSV
+          </label>
+          <button id="refreshButton" type="button">Refresh</button>
+        </div>
+      </header>
+
+      <section class="metrics" aria-label="Pipeline metrics">
+        <article><span id="totalJobs">0</span><p>Total roles</p></article>
+        <article><span id="totalCompanies">0</span><p>Company targets</p></article>
+        <article><span id="shortlistedJobs">0</span><p>Shortlisted</p></article>
+        <article><span id="approvalJobs">0</span><p>Needs approval</p></article>
+        <article><span id="submittedJobs">0</span><p>Submitted</p></article>
+      </section>
+
+      <section class="toolbar" aria-label="Filters">
+        <input id="searchInput" type="search" placeholder="Search company, role, notes, tags" />
+        <select id="statusFilter"><option value="">All statuses</option></select>
+        <select id="scoreFilter">
+          <option value="0">All scores</option>
+          <option value="70">70+</option>
+          <option value="85">85+</option>
+        </select>
+      </section>
+
+      <section class="grid" id="jobGrid" aria-live="polite"></section>
+
+      <section class="section-head">
+        <p class="eyebrow">Cold Outreach</p>
+        <h2>Company Targets</h2>
+      </section>
+
+      <section class="grid" id="companyGrid" aria-live="polite"></section>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
