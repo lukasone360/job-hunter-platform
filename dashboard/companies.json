@@ -1,0 +1,29 @@
+[
+  {
+    "company_id": "sample-neural-interface-co",
+    "date_found": "2026-09-21",
+    "last_checked": "2026-09-21",
+    "source": "sample",
+    "source_url": "https://example.com/companies",
+    "company": "Example Neural Interface Co",
+    "website": "https://example.com",
+    "career_url": "https://example.com/careers",
+    "priority_track": "Neurotechnology and brain-focused companies",
+    "location": "Remote",
+    "company_stage": "Startup",
+    "fit_score": "91",
+    "status": "research",
+    "next_action": "Draft cold outreach",
+    "opening_found": "no",
+    "relevant_role_url": "",
+    "contact_name": "",
+    "contact_title": "",
+    "contact_url": "",
+    "contact_email": "",
+    "cold_email_status": "not_started",
+    "outreach_status": "not_contacted",
+    "why_relevant": "Brain-computer-interface startup aligned with neurotechnology priority",
+    "notes": "Sample company target for cold outreach testing; replace with real data",
+    "tags": "neurotech;bci;startup"
+  }
+]
