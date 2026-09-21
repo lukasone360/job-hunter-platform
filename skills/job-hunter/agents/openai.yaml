@@ -1,0 +1,4 @@
+interface:
+  display_name: "Job Hunter"
+  short_description: "Find, score, track, and draft job applications"
+  default_prompt: "Use $job-hunter to find relevant roles, update my tracker, and prepare approval-ready applications."
