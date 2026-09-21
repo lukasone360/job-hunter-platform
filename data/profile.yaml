@@ -1,0 +1,265 @@
+# Job-search profile for the job-hunter agent.
+# Keep private identity details, exact work authorization, and resume facts synced from the resume before applying.
+candidate:
+  name: "Your Name"
+  headline: "Fourth-year biomedical engineering, biology, and neuroscience student interested in AI, neurotechnology, biotech, medical technology, and applied research"
+  location: "Israel / Remote"
+  timezone: "Asia/Jerusalem"
+  education:
+    status: "Fourth-year student"
+    fields:
+      - "Biomedical engineering"
+      - "Biology"
+      - "Neuroscience"
+  work_authorization: "Confirm before applying"
+  linkedin_url: ""
+  github_url: ""
+  portfolio_url: ""
+  resume_source: "User will provide resume; do not infer resume facts until uploaded"
+
+positioning:
+  core_story: "A broad biomedical engineering, biology, and neuroscience background with strong learning ability and interest in applying AI and advanced technology to brain science, medicine, biotech, and high-tech products."
+  search_style: "Broad but ranked. Search across research, engineering, R&D, product, and applied technical roles rather than one narrow title."
+  strengths_to_validate_from_resume:
+    - "AI/LLM experience"
+    - "coding and data analysis"
+    - "biomedical engineering projects"
+    - "biology/neuroscience lab or research experience"
+    - "medical device or imaging exposure"
+    - "product thinking and communication"
+  do_not_claim_until_resume_confirms:
+    - "specific programming languages"
+    - "published research"
+    - "clinical experience"
+    - "hands-on device design"
+    - "LLM training experience"
+    - "regulatory or quality-system experience"
+
+search:
+  priority_tracks:
+    - rank: 1
+      name: "Neurotechnology and brain-focused companies"
+      description: "Companies building products, devices, interfaces, models, diagnostics, or research platforms related to the brain, neuroscience, neural data, cognition, BCIs, neuromodulation, neuroimaging, or computational neuroscience."
+      example_companies:
+        - "Neuralink"
+        - "Synchron"
+        - "Precision Neuroscience"
+        - "Paradromics"
+        - "Kernel"
+        - "Blackrock Neurotech"
+        - "Neurable"
+        - "MindMaze"
+        - "Cognito Therapeutics"
+      target_keywords:
+        - "brain-computer interface"
+        - "BCI"
+        - "neurotechnology"
+        - "computational neuroscience"
+        - "neural engineering"
+        - "neural data"
+        - "neuroimaging"
+        - "neuromodulation"
+        - "cognitive neuroscience"
+        - "brain signals"
+    - rank: 2
+      name: "AI labs, LLMs, and model-building companies"
+      description: "Companies training, building, evaluating, or integrating AI models, especially LLMs and research-heavy applied AI teams."
+      example_companies:
+        - "OpenAI"
+        - "Anthropic"
+        - "Google DeepMind"
+        - "Meta AI"
+        - "Mistral AI"
+        - "Cohere"
+        - "Hugging Face"
+        - "AI21 Labs"
+        - "NVIDIA"
+      target_keywords:
+        - "LLM"
+        - "large language model"
+        - "AI research"
+        - "machine learning"
+        - "model training"
+        - "model evaluation"
+        - "alignment"
+        - "multimodal AI"
+        - "AI safety"
+        - "research engineer"
+        - "applied scientist"
+    - rank: 3
+      name: "Biotech, medical devices, imaging, and medical software"
+      description: "Companies developing technology for medicine, including devices, diagnostics, MRI/imaging, digital health, clinical AI, medical SaaS, robotics, biotech platforms, and healthcare infrastructure."
+      example_companies:
+        - "Insightec"
+        - "Aidoc"
+        - "Zebra Medical Vision"
+        - "Viz.ai"
+        - "Medtronic"
+        - "Philips Healthcare"
+        - "GE HealthCare"
+        - "Siemens Healthineers"
+        - "Intuitive Surgical"
+        - "Tempus"
+      target_keywords:
+        - "medical device"
+        - "MRI"
+        - "medical imaging"
+        - "digital health"
+        - "clinical AI"
+        - "biotech"
+        - "diagnostics"
+        - "healthcare SaaS"
+        - "R&D engineer"
+        - "biomedical engineer"
+
+  target_roles:
+    - "AI Research Intern"
+    - "Machine Learning Intern"
+    - "Research Assistant"
+    - "Research Engineer Intern"
+    - "Applied AI Intern"
+    - "LLM Evaluation Analyst"
+    - "AI Data / Model Evaluation Specialist"
+    - "Biomedical Engineer Intern"
+    - "Neurotechnology Intern"
+    - "Neuroscience Research Assistant"
+    - "Computational Neuroscience Intern"
+    - "Medical Device R&D Intern"
+    - "R&D Engineer Intern"
+    - "Clinical AI / Medical AI Intern"
+    - "Medical Imaging Research Assistant"
+    - "Junior Product Manager"
+    - "Associate Product Manager"
+    - "Product Analyst"
+    - "Technical Product Intern"
+    - "Software / Data Intern in healthcare or AI"
+  role_families:
+    - "AI research"
+    - "machine learning engineering"
+    - "model evaluation"
+    - "neurotechnology"
+    - "computational neuroscience"
+    - "biomedical R&D"
+    - "medical devices"
+    - "medical imaging"
+    - "healthtech software"
+    - "technical product management"
+    - "data analysis for biotech or medicine"
+  seniority:
+    - "student"
+    - "intern"
+    - "working student"
+    - "research assistant"
+    - "junior"
+    - "entry-level"
+    - "associate"
+    - "stretch role if unusually strong fit"
+  locations:
+    - "Israel"
+    - "Tel Aviv"
+    - "Jerusalem"
+    - "Remote"
+    - "Europe remote"
+    - "US remote if available to international candidates"
+  work_models:
+    - "remote"
+    - "hybrid"
+    - "onsite if role is exceptional or local"
+  compensation:
+    minimum: ""
+    currency: "USD"
+    note: "Not currently the primary filter; do not reject strong student/research roles solely for missing compensation."
+  industries_preferred:
+    - "Neurotechnology"
+    - "Brain-computer interfaces"
+    - "Computational neuroscience"
+    - "AI research"
+    - "LLMs"
+    - "Model training and evaluation"
+    - "Medical AI"
+    - "Medical devices"
+    - "Medical imaging"
+    - "Biotech"
+    - "Digital health"
+    - "Healthcare SaaS"
+    - "Biomedical R&D"
+  industries_avoid:
+    - "Gambling"
+    - "Predatory lending"
+    - "Roles unrelated to technology, science, medicine, AI, product, or engineering"
+  company_stage:
+    - "University lab"
+    - "Research institute"
+    - "Startup"
+    - "Seed"
+    - "Series A"
+    - "Series B"
+    - "Growth"
+    - "Public"
+
+matching:
+  top_fit_signals:
+    - "Role combines neuroscience or biology with engineering, AI, data, software, devices, or product."
+    - "Role is in a brain/neurotechnology company even if title is broad."
+    - "Role involves LLMs, AI model training, AI evaluation, or applied AI research."
+    - "Role welcomes students, interns, research assistants, junior candidates, or interdisciplinary backgrounds."
+    - "Role offers high learning velocity and real technical or research ownership."
+    - "Company integrates technology into medicine through devices, imaging, SaaS, diagnostics, robotics, or clinical AI."
+  acceptable_stretch_conditions:
+    - "The role asks for more experience than the candidate has, but is a strong domain fit and has student/junior-friendly wording."
+    - "The title is product or analyst rather than engineer, but the product is deeply technical and medical/AI-related."
+    - "The role is not explicitly biomedical but can use the candidate's interdisciplinary background."
+  reject_or_low_score_signals:
+    - "Pure sales, customer support, or operations with no technical, product, research, medical, or scientific path."
+    - "Senior-only role with hard requirements for many years of industry experience."
+    - "Healthcare role with no technology, AI, research, device, software, or product component."
+    - "Posting requires confirmed work authorization that is incompatible or unknown."
+
+application:
+  approval_required_before_submit: true
+  approval_required_before_message: true
+  approval_required_before_resume_upload: true
+  default_resume_version: "base"
+  cover_letter_style: "concise, specific, intellectually curious, interdisciplinary, confident without overselling"
+  truthful_only: true
+  do_not_invent:
+    - "employment history"
+    - "metrics"
+    - "education"
+    - "work authorization"
+    - "salary history"
+    - "references"
+    - "programming languages"
+    - "research publications"
+    - "hands-on lab/device experience"
+
+sources:
+  include:
+    - "company career pages"
+    - "ATS pages such as Greenhouse, Lever, Ashby, Workday"
+    - "LinkedIn job search and company pages when available and permitted"
+    - "Google searches targeting exact company career pages and ATS postings"
+    - "public job boards that permit browsing"
+    - "AI lab career pages"
+    - "VC portfolio job boards"
+    - "university lab pages and research institute openings"
+    - "biotech, neurotech, and healthtech newsletters or curated boards"
+  exclude:
+    - "sources requiring ToS-violating scraping"
+    - "private accounts not connected by user"
+    - "automated submissions without explicit approval"
+
+ranking:
+  shortlist_threshold: 82
+  review_threshold: 68
+  reject_below: 45
+  priority_bonus:
+    neurotechnology_or_brain_company: 15
+    ai_model_building_or_llm_work: 12
+    biotech_or_medtech_with_real_technology: 10
+    student_or_intern_friendly: 8
+    interdisciplinary_bio_ai_fit: 8
+  uncertainty_penalty:
+    resume_evidence_not_yet_verified: 8
+    work_authorization_unknown: 12
+    compensation_unknown: 2
