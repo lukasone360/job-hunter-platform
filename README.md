@@ -39,14 +39,4 @@ python3 -m http.server 8787
 
 This is a supervised agent system. It can search, evaluate, track, draft, and send a digest to your personal assistant. It should not submit, message companies, upload files, or represent you externally without explicit approval.
 
-## GitHub / Interview Angle
 
-This project demonstrates practical agent design:
-
-- persistent instructions via a Codex skill,
-- user-owned configuration for profile and Instinct delivery,
-- tool and permission boundaries,
-- structured memory,
-- repeatable workflows,
-- human-in-the-loop automation,
-- a dashboard for operational visibility.
